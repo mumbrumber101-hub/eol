@@ -2561,7 +2561,30 @@ dialog.dict-popup::backdrop { background: rgba(32,21,13,.12); }
 #chapters .chapter-content :is(p,li){overflow-wrap:break-word}
 }
 
-</style></head>
+</style><style id="topic-styles">
+@media screen {
+:is(#cosmology,#themes) {max-width:46rem;margin-inline:auto}
+:is(#cosmology,#themes) :is(p,li){font:21px/31.5px 'EB Garamond',Georgia,serif;letter-spacing:normal;text-align:left;overflow-wrap:break-word}
+:is(#cosmology,#themes) li{margin:.45rem 0}
+:is(#cosmology,#themes)>h3{padding-left:.85rem;line-height:1.4;letter-spacing:.055em;scroll-margin-top:var(--eol-nav);outline-offset:.25rem}
+:is(#cosmology,#themes) h4{font-size:21px;line-height:1.35;margin:1.6rem 0 .5rem}
+:is(#cosmology,#themes) .epigraph{margin:1.35rem 30px;padding:0 0 0 1rem;border-left:3px solid #356269;background:none}
+:is(#cosmology,#themes) .epigraph p{margin-bottom:.45rem;font:20px/30px 'EB Garamond',Georgia,serif;text-align:start}
+:is(#cosmology,#themes) .epigraph-source{font:17px/1.45 'EB Garamond',Georgia,serif;color:#574539}
+.topic-list {margin:0 0 1.6rem;border-bottom:1px solid var(--vellum-shadow);padding:0 0 .65rem}
+.topic-list summary {font-size:19px;font-weight:600;line-height:1.4;color:var(--wine);cursor:pointer;max-width:fit-content}
+.topic-list>div {display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,255px),1fr));gap:.1rem 1rem;margin:.55rem 0 .4rem;align-items:start}
+.topic-list a{color:var(--celtic-green);text-decoration:underline;text-decoration-thickness:1px;text-underline-offset:.19em;display:block;padding:.35rem .15rem;font:18px/1.27 'EB Garamond',Georgia,serif}
+.topic-list a:hover{color:var(--wine-deep)}
+.topic-list :is(summary,a):focus-visible{outline:2px solid var(--wine);outline-offset:3px}
+}
+@media screen and (max-width:640px){
+ :is(#cosmology,#themes) .epigraph{margin-inline:5vw;padding-left:.68rem}
+ :is(#cosmology,#themes)>h3{font-size:1.03rem;overflow-wrap:break-word}
+}
+@media print{.topic-list{display:none}}
+</style>
+</head>
 <body>
     <header>
         <h1>East of Laughter</h1>
@@ -2743,7 +2766,7 @@ dialog.dict-popup::backdrop { background: rgba(32,21,13,.12); }
                         <dd>John takes up ventriloquism to account for the independent voice coming from his belly. Solomon insists on six months of touring every year (11–13).</dd>
                     </dl>
                     <div class="fate-note">
-                        <strong>Fate</strong> John asks whether Solomon can survive him. Solomon admits he will be only half the mathematician. Later that Friday Prince Leonardo kills John at Port Saint Mary (114–15).
+                        <strong>Fate</strong> John asks whether Solomon can survive him. Solomon admits he will be only half the mathematician. Later that Friday Prince Leonardo kills John on the shore. Castletown’s mayor claims jurisdiction over the spot (114–16).
                     </div>
                 </div>
                 </div><!-- end Izzersted-Towntower -->
@@ -3013,7 +3036,7 @@ dialog.dict-popup::backdrop { background: rgba(32,21,13,.12); }
                     <div class="character-quote">All sea goddesses, of whatever seas anywhere in the world, are exactly sixteen years old.</div>
                     <dl class="character-details">
                         <dt>Residence</dt>
-                        <dd>Port Saint Mary, Isle of Man—"twenty-nine miles from Ireland, thirty-one miles from England, and twenty-one miles from Scotland. But the miles to Scotland are very long miles because of the treacherous currents and the howling winds."</dd>
+                        <dd>Port Saint Mary, Isle of Man. The narrator puts the island twenty-nine miles from Ireland, thirty-one from England and twenty-one from Scotland. The Scottish miles are long ones on account of the winds and currents (36–37).</dd>
                         <dt>Description</dt>
                         <dd>"A handsome woman with brandy-colored hair and eyes the color of those of a Manx cat." Named for her "brandy voice"—"that mellow and slightly strained voice that she got from shouting at the gulls, terns, loons, and other sea-and-shore birds on her own island shore. Those birds will not answer you, you know, unless you shout at them."</dd>
                         <dt>The Balloon Dress</dt>
@@ -3563,7 +3586,7 @@ dialog.dict-popup::backdrop { background: rgba(32,21,13,.12); }
 <div class="chapter-section"><h4 class="chapter-section-title" data-no-dict>Epigraph</h4>
 <blockquote class="chapter-epigraph" data-no-dict><p>“To sum up, I think that all suggested accounts of the origin of the Solar System are subject to serious objections. The conclusion in the present state of the subject would be that the system cannot exist.”</p><div class="chapter-epigraph-source">Harold Jeffres, 1970 (107)</div></blockquote></div>
 <div class="chapter-section"><h4 class="chapter-section-title" data-no-dict>Place and music</h4>
-<p>Port Saint Mary shares the gallows at Spanish Head with Port Erin and Castletown. Mary Brandy Manx can see the hanging from the windows of the Mayor’s Residence (107–108, 114–15).</p>
+<p>Mary Brandy can see the hanging from her house in Port Saint Mary. The gallows serves all three towns. Mayor McEnglish claims the strip of shore for Castletown and points to its pennant flying over the gallows (107–108, 114–16).</p>
 <p>Gregory O’Growley has three nephews ready to play <em>Friday at Port Saint Mary for Three Penny-Whistles</em> when Mary Brandy signs the articles founding their college (117). By night the townspeople are fighting off the nightmares with that tune and its near twin, <em>Friday at Port Saint Mary for Three Hundred Hunting-Horns</em> (119–20).</p></div>
 <div class="chapter-section"><h4 class="chapter-section-title" data-no-dict>Scenes and details</h4>
 <ul class="chapter-scenes">
@@ -3577,7 +3600,7 @@ dialog.dict-popup::backdrop { background: rgba(32,21,13,.12); }
 <div class="chapter-section"><h4 class="chapter-section-title" data-no-dict>The losses at Port Saint Mary</h4>
 <p>The messenger reports that the Hsiang Giant died in his sleep overnight (109).</p>
 <p>John Barkley Towntower dies of the attack and Prince Leonardo the Great of the hanging that saves Solomon. Leo Parisi holds Leonardo responsible for Atrox and Roderick and suspects him of having killed Jane, who came back (115–16).</p>
-<p>Thirteen die in the walking nightmares across the three towns. Hieronymous Talking-Crow chokes to death in his sleep. He had asked to have his body sent home to the United States. The party has lost three at Port Saint Mary and still numbers twelve (120–21).</p></div>
+<p>Thirteen die in the walking nightmares across the three towns. Hieronymous Talking-Crow chokes to death in his sleep. He had asked to have his body sent home to the United States. The party has lost three on the Isle of Man and still numbers twelve (120–21).</p></div>
 <div class="chapter-section"><h4 class="chapter-section-title" data-no-dict>Passages</h4>
 <blockquote class="chapter-quote" data-no-dict><p>“That’s what a conscience is for.”</p><div class="chapter-quote-source">Prince Leonardo, when Solomon asks if his conscience is bothering him (109)</div></blockquote>
 <blockquote class="chapter-quote" data-no-dict><p>“We must find New Giants, or we must drown.”</p><div class="chapter-quote-source">Daniel Delany, <em>Dublin Morning Docket</em> (113)</div></blockquote>
@@ -3741,214 +3764,216 @@ dialog.dict-popup::backdrop { background: rgba(32,21,13,.12); }
         <!-- COSMOLOGY -->
         <section id="cosmology">
             <h2>Cosmology</h2>
+<details class="topic-list" data-no-dict><summary>Browse 12 topics</summary><div><a href="#cosmology-pillars">The Twenty-One Pillars</a><a href="#cosmology-aeons">The Changing of the Aeons</a><a href="#cosmology-unreality">The Unreality of the World</a><a href="#cosmology-input">Giant Input and World Failure</a><a href="#cosmology-scribbling-characters">Atrox’s Scribbling Characters</a><a href="#cosmology-beings">The Hierarchy of Beings</a><a href="#cosmology-days">The Day Structure</a><a href="#cosmology-terminals">Modern World Terminals</a><a href="#cosmology-brandon">Saint Brandon’s Cosmography</a><a href="#cosmology-ogre">The Ogre-Siog on the Inside and the Outside</a><a href="#cosmology-alexander">Alexander the Great on Reality</a><a href="#cosmology-fort">The Fortean Universe</a></div></details>
 
-            <div class="epigraph">
-                <p>"But I am one of the Pillars Who Sustain the World, so I am able to say that our full complement of Pillars is twenty-one, and they are in three groups of seven each. There are Seven Saints to insure the rectitude of the world, Seven Technicians to insure the technology of the world, and Seven Scribbling Giants to write the scenarios and histories for the world."</p>
-                <div class="epigraph-source">—Der Alpenriese</div>
-            </div>
+            <blockquote class="epigraph">
+                <p>“There are Seven Saints to insure the rectitude of the world, Seven Technicians to insure the technology of the world, and Seven Scribbling Giants to write the scenarios and histories for the world.”</p>
+                <div class="epigraph-source">Der Alpenriese (1)</div>
+            </blockquote>
 
-            <h3>The Pillars of Rectitude</h3>
-            <p>The fundamental structure of the world relies on twenty-one "Pillars" (also called "Pillars of Righteousness" or "Pillars of Wisdom") who sustain it:</p>
+            <h3 id="cosmology-pillars">The Twenty-One Pillars</h3>
+            <p>In the opening epigraph the Alpine Giant counts himself among the twenty-one Pillars Who Sustain the World. On his deathbed he calls them the Pillars of Wisdom. When Monika asks the Ifrit to fill the last vacancy, she calls them the Pillars of Righteousness (1, 153, 162).</p>
             <ul style="margin-left: 1.5rem; margin-bottom: 1rem;">
-                <li><strong>Seven Saints</strong> — "The Saints are the easiest to replace; there are always plenty of competent saints in the world."</li>
-                <li><strong>Seven Technicians</strong> — "The Technicians are only slightly more difficult to replace; the difficulty is in selecting from an overabundance of them."</li>
-                <li><strong>Seven Scribbling Giants</strong> — "But the trouble is with Giants. These must often endure in their onerous jobs for very many years, hoping in vain for replacements so that they may be allowed to die."</li>
+                <li><strong>Seven Saints</strong> see to the rectitude of the world. The Alpine Giant considers them the easiest to replace. There are always plenty of competent saints (1).</li>
+                <li><strong>Seven Technicians</strong> keep the world’s technology in order. The difficulty here is choosing among so many candidates (1).</li>
+                <li><strong>Seven Scribbling Giants</strong> write the world’s history in advance. A Giant may have to wait years for somebody to take his place so that he can die (1, 153).</li>
             </ul>
-            <p>"When a Pillar fails or dies, the world will stumble a bit until his replacement is found. If two or more Pillars fail at once, the world will stagger and nearly fall."</p>
+            <p>The world stumbles when one Pillar fails or dies. If two fail together it nearly falls. The messenger who brings Mary Brandy word of the Hsiang Giant’s death already knows that Atrox is dead. He has come to tell her that a third Giant, his own master, would like to die (1, 109–10).</p>
 
-            <h3>The Changing of the Aeons</h3>
-            <p>The novel's crisis occurs during a cosmological shift: "the Changing of the Aeons again; and the Giants will be in the ascendancy for the aeon that is now beginning." The murder of Atrox Fabulinus comes at the worst possible moment—when the Scribbling Giants are about to become "the dominant seven" for the new age. Without a new Head Giant, "the world will not be able to survive."</p>
+            <h3 id="cosmology-aeons">The Changing of the Aeons</h3>
+            <p>Atrox is murdered at Oosterend just as the Scribbling Giants are due to take precedence among the three sevens (1, 90–92). The dying Alpine Giant wonders where they can find a Giant big enough to take the place of Atrox (153–54). A second doubt goes back to the opening epigraph. Both the Alpine Giant there and Gorgonius on the Eighth Day allow for the possibility that the new aeon may never begin (1, 161).</p>
 
-            <h3>The Unreality of the World</h3>
-            <p>The novel's metaphysical premise is established in Chapter 1 through Hilary's computerized fish business. His computer generates fish by programming rather than nature, proving that in an unreal world, "the amount of fish that may be taken out of a lake has no connection with the amount of fish in the lake."</p>
+            <h3 id="cosmology-unreality">The Unreality of the World</h3>
+            <p>A chapter in a computer manual proposes a joke experiment. In an unreal world a computer could prescribe the catch without regard to the number of fish in the lake. Hilary Ardri tries it on Lake Tenkiller. There are no fish to catch, yet more than three thousand Oklahoma stores receive his fish every morning (4–6).</p>
 
-            <div class="epigraph">
-                <p>"To be real is to be unique. To be unreal is to be common. And the odds in favor of the world being unreal are prohibitive. There is only one chance in all infinity of it being real. But there are a billion billion and ongoing billions of chances of it being unreal."</p>
-            </div>
+            <blockquote class="epigraph">
+                <p>“To be real is to be unique. To be unreal is to be common.”</p><div class="epigraph-source">The narrator (6)</div>
+            </blockquote>
 
-            <p>The unreality extends to matter itself. As Leo Parisi observes: "The atoms are no more than empty boxes... They contain only rough schematics of even rougher schematics. It's as though a person would spend thirty million lira for a new car and get a very rough sketch of a car instead." A "brilliant critic in the late twentieth century" is quoted: "If you ever meet a happy artist in any of the arts, fall back and regroup... for you will have stumbled into an unreal world."</p>
+            <p>Leo Parisi remembers a time when the inside of an atom had as much detail as the whole universe outside it. What he finds there now reminds him of a man who pays thirty million lira for a new Tuono and gets a child’s drawing of a car (22). Charles Fort has a different account of the interior of an atom. He spent thirty-one days at the circus there (133).</p>
 
-            <h3>Giant Input and World Failure</h3>
-            <p>The Scribbling Giants provide "input" to the world—they write its scenarios and histories. Without their input, the world suffers from a kind of cosmic anemia:</p>
+            <h3 id="cosmology-input">Giant Input and World Failure</h3>
+            <p>Gregory O’Growley says the world is dying of anemia for lack of input (109). In the <em>Dublin Docket</em>, Hennessee lists what the instruments have recorded in twenty-four hours. Daniel Delany traces the world’s dependence on the Giants to the kinglet who ordered Atrox to write its history down to doomsday (110–13). Father Kirkpatrick says, “The failure of worldwide input is only the failure of grace” (118).</p>
             <ul style="margin-left: 1.5rem; margin-bottom: 1rem;">
-                <li>Gorgonius reports a loss of as much as twelve percent of the light of the sun, moon and stars on Saturday (122).</li>
-                <li>Gravity decreases</li>
-                <li>The magnetic field decays</li>
-                <li>The "efflux of Helium-4" into the atmosphere fails</li>
-                <li>The "bonding of the earth's pelt" loosens (causing rock slides)</li>
-                <li>The world becomes "aimless and arrant"</li>
+                <li>At Lecco Gorgonius measures a loss of as much as twelve percent of the light of the stars, moon and sun. His measurements agree with those made that morning on Mont Blanc (122).</li>
+                <li>Local gravity has diminished. Hennessee recalls that gravity was once thought universal (111).</li>
+                <li>Hennessee reports a weakening of the earth’s magnetic field and of the Coriolis force (111).</li>
+                <li>Less helium-4 escapes into the atmosphere. The rate returns to normal at the close of the Eighth Day (111, 169).</li>
+                <li>Gorgonius warns Faunus, Laughter-Lynn and Leo that the earth’s pelt has come loose. Laughter-Lynn laughs at the idea of warning fleas that a dog has a few loose hairs. The rockslide buries all three (138–40).</li>
+                <li>One of the dead on the Eighth Day describes a world that has lost the thread of its story. Such a world is “aimless and arrant” (168).</li>
             </ul>
 
-            <h3>Atrox's Scribbling Characters</h3>
-            <p>Atrox didn't write the future alone. He created other writers as characters to help him:</p>
-            <div class="epigraph">
-                <p>"I was called the Roman Rabelais by my contemporaries, and I never knew the meaning of the jibe. So after the last of my joking contemporaries was dead, I did create a character named Rabelais and I did set him to writing in Future France in the sixteenth century. But this Rabelais was perverse. Instead of writing about his own day, he turned backwards to me and wrote about myself and my father and our family of giants."</p>
-                <div class="epigraph-source">—Atrox Fabulinus</div>
-            </div>
-            <p>Atrox also created <strong>Balzac</strong>—"by far the best of my writing characters"—to write nineteenth-century Paris, and <strong>Charles Fort</strong> "to do my skies of the future. I had more trouble doing the skies of the future than any other thing." These "scribbling characters" explain how a single Giant could write the future across multiple centuries and continents.</p>
+            <h3 id="cosmology-scribbling-characters">Atrox’s Scribbling Characters</h3>
+            <p>At Oosterend Atrox says he lives in the year 453 and has written nearly to the year 2000. Caesar Oceano suggests that he lighten his load by writing a few writers into the story. Atrox has tried it. To find out why his contemporaries called him the Roman Rabelais, he made a writer named Rabelais and put him in sixteenth-century France (86–88, 130).</p>
+            <blockquote class="epigraph">
+                <p>“But this Rabelais was perverse. Instead of writing about his own day, he turned backwards to me and wrote about myself and my father and our family of giants. Mostly he got us pretty accurate, but that was no help in illuminating the future.”</p>
+                <div class="epigraph-source">Atrox Fabulinus (87–88)</div>
+            </blockquote>
+            <p>Atrox had visited Paris once in his youth. He was jailed and nearly hanged for stealing chickens. He left nineteenth-century Paris to <strong>Balzac</strong>, whom he judges the best of his writers. The skies of the future gave him more trouble than anything else. He entrusted them to <strong>Charles Fort</strong> in twentieth-century America (88). At Lecco, when Jane calls up Fort, the sky comes indoors. Fort scratches a match on it to light his cigar (130).</p>
 
-            <h3>The Hierarchy of Beings</h3>
+            <h3 id="cosmology-beings">The Hierarchy of Beings</h3>
             
             <h4>The Ifrits (Jinns)</h4>
-            <p>The Ifrits are the "missing links" between apes and humans—though not in the Darwinian sense:</p>
-            <div class="epigraph">
-                <p>"We Ifrits are the real 'missing links' between monkey-apes and humans, and we prove the strange notions false. We are not perceived as missing links because we are almost always invisible to humans. And when we are seen by humans we are usually seen in low resolution, in brief moments, and clothed in flowing robes. No human has ever seen the true shape of our ankles, for instance."</p>
-                <div class="epigraph-source">—The Ifrit</div>
-            </div>
-            <p>The Ifrits are one hour older than humans (while the intelligent animals—monkeys, apes, bears, elephants, camels, whales, dolphins—are two hours older). They have never been born and have never died. They have "the most acute hearing of any species"—they can hear "everything spoken or whispered anywhere on earth or in the heavens or in any of the four limbos or the seven hells." They spend millennia contemplating questions about God and numbers: "Usually we have a thousand years or so to think about what we're going to say, and then we usually bust it."</p>
+            <p>All Monika wants of the Ifrit who appears at Klavierschloss on Sunday is that he stay a while and talk. She asks him to go easy on the almonds at his banquet. This is the visitor Denis later claims to have forged along with the lamp (145–47, 151).</p>
+            <blockquote class="epigraph">
+                <p>“No human has ever seen the true shape of our ankles, for instance.”</p>
+                <div class="epigraph-source">The Ifrit at Klavierschloss (148)</div>
+            </blockquote>
+            <p>He gives monkeys, apes, bears, elephants, camels, whales and dolphins an hour’s start on the Jinns, the Jinns an hour’s start on mankind. He believes the Ifrits are the “missing links” for which the Darwinians have been looking. Their discovery, he says, would disprove the theory. Solomon asks where to find their fossil bones. No Ifrit has ever died, or been born for that matter. They hear whispers in all four limbos and seven hells, and can even hear a camel think if it sounds its thoughts a little. Bottled up for thousands of years, they wonder how God spent his time before he made time, and whether the number one might already be a million and one (147–49).</p>
 
             <h4>Angels</h4>
-            <p>Angels like Isradel (the Archangel with the flaming sword, who guards the entrance to the Eighth Day) exist physically and can be interacted with. "Angels sometimes move so slowly that people don't realize that they're alive." Isradel's eyes "blink every seventeen minutes"; his flaming sword "turned every way, but it turns so many ways that it seems to be a loop." People used to tie their onagers to him for a hitching post.</p>
+            <p>The Dublin museum catalog offers a bronze statuette for sale. Laughter-Lynn knows him as the Archangel Isradel. A photographer has caught him blinking once every seventeen minutes. His flaming sword turns so many ways it looks like a loop. People used to hitch their horses to him (59–60). Six nights later Jane points out the warden of Joy Garden. Perpetua greets the same Isradel and much of Laughter-Lynn’s speech comes round again. “He is of Archangel flesh, and he is alive.” This time the city is the City of the Eighth Day and the beasts tied to him were onagers (160–61).</p>
 
             <h4>The Dead</h4>
-            <p>The boundary between living and dead is porous. The Morning Angel offers the definitive view:</p>
-            <div class="epigraph">
-                <p>"The life-death opposition is entirely overblown. Death is but a minor episode in life. I surely wouldn't count it among the ten great turning-points of my life."</p>
-                <div class="epigraph-source">—The Morning Angel</div>
-            </div>
-            <p>Charles Fort, dead sixty-six years, reports: "Dying was one of the least important things in my life anyhow. The only difference is that I know more people now. I know the living and the dead. I've been alive and I've been dead, but dead's a little bit better. It's more spacious."</p>
+            <p>At Gaire Castle the Morning Angel has an opinion on the relative importance of life and death. Among his listeners is Hilary Ardri, whose wife was murdered the night before (70).</p>
+            <blockquote class="epigraph">
+                <p>“Death is but a minor episode in life. I surely wouldn’t count it among the ten great turning-points of my life.”</p>
+                <div class="epigraph-source">The Morning Angel (70)</div>
+            </blockquote>
+            <p>At Lecco, sixty-six years after his death, Charles Fort can count a larger circle of acquaintances. “I know the living and the dead.” He has room to move about now, even inside an atom. Size gave him some trouble on those excursions when he was alive (132–33).</p>
 
-            <h3>The Day Structure</h3>
+            <h3 id="cosmology-days">The Day Structure</h3>
             
             <h4>The Seven Regular Days</h4>
-            <p>Monday through Sunday proceed normally, each mapped to a location and marked by deaths, discoveries, and Giant successions.</p>
+            <p>The Group spends Monday at Sora, Tuesday at Gaire Castle and Wednesday at Oosterend. Thursday takes them to East Sussex and Friday to Port Saint Mary (42, 62, 74, 94, 106–7). At Port Saint Mary Denis reckons by the clock at home in Lecco. Midnight has struck there and it’s Saturday, with “still four more days in this week.” Even after Sunday at Klavierschloss they’ll have two days left (121, 143–44).</p>
 
             <h4>The Eighth Day</h4>
-            <p>"A Computerized State of Mind"—both a time, a place, and a condition that "does not impinge on ordinary time or ordinary place." Located "East of Joy Garden." On the Eighth Day, "the dead and the living mingle there on easy terms of friendliness and familiarity. The dead seem a little more talented, but there is no wall between the two groups."</p>
-            <p>The dead consider life "a minor early experience" and tell the living: "Why worry about life? It's only temporary."</p>
-            <p>About a million people in the world know about and enjoy the Eighth Day.</p>
+            <p>Diogenes Pontifex calls the Eighth Day “a time and a place and a condition.” He objects to fitting it between Sunday and Monday on an ordinary calendar. Jane locates it “East of Joy Garden.” In its city it is always afternoon (159–61).</p>
+            <p>The living and the dead get along so well here they can scarcely tell one another apart. The dead have a slight edge in talent. They remember life as “a minor early experience,” though they’re following the events of this particular week with considerable suspense (168).</p>
+            <p>Arpad Arutinov puts the number of people enjoying extra days at about a million in a world of six billion. Pontifex gives the same figure for the Eighth Day alone (159–60).</p>
 
             <h4>The Ninth Day</h4>
-            <p>"A much more rarified computerized state of mind." Only about a thousand people in the world know about and enjoy the Ninth Day. Its "twenty-four hours are represented by twenty-four seconds of regular time"—"if a special person, a very special person... should blink for a full second (a full second is about the equivalent of three-and-a-third ordinary blinks) he may be living an hour in the Ninth Day of the Week. Or it may be merely that his eyes are a little tired."</p>
+            <p>For Pontifex the Ninth Day is “a much more rarified computerized state of mind.” Only about a thousand people know and enjoy it. Countess Maude and every surviving member of the Group qualify. They can spend its twenty-four hours in twenty-four seconds of ordinary time, on any day of the week. A man who blinks for a full second may have spent an hour in the Ninth Day. “Or it may be merely that his eyes are a little tired” (160, 170).</p>
 
-            <h3>Modern World Terminals</h3>
-            <p>Transportation between locations occurs via "modern world terminals." The oldest, at Gaire Castle, dates from the eighth century and is non-instantaneous—its "mechanism is so jerky" that it drops travelers rudely into streets that have sunk six feet over twelve centuries. Later terminals are instantaneous.</p>
+            <h3 id="cosmology-terminals">Modern World Terminals</h3>
+            <p>The landslide buries the Parisis’ terminal. Laughter-Lynn gets the Group to Dublin by the oldest world terminal of all, the eighth-century one at Gaire Castle. The newer shuttles travel instantaneously. This one takes its time and drops everybody on the paving stones. Laughter-Lynn reckons the street has sunk six or seven feet in twelve centuries (58–59). Countess Maude makes it from Dublin to the foot of the rockslide at Lecco in twenty minutes. Her verdict on the family terminal is “It gets me places” (141).</p>
 
-            <h3>Saint Brandon's Cosmography</h3>
-            <p>Saint Brandon (appearing at Gaire Castle, Ch. 5) explains a radical alternative geography:</p>
-            <div class="epigraph">
-                <p>"I believed in the lens-shaped earth, and I still do. The lens-shaped earth is the real earth, and the spherical earth on which it floats is the less real earth. I once sailed to the very edge of the lens-shaped earth and was able to look down over the edge of it and into the foggy void. Part of the fog in the void is the spherical earth which is less than cloud-thin when seen correctly. The lens-shaped earth is about eighteen hundred miles in diameter, about a hundred miles thick at its center, and no more than a hundred feet thick at its edge."</p>
-                <div class="epigraph-source">—Saint Brandon</div>
-            </div>
-            <p>The lens-shaped (real) world "does not always occupy the same place on the less-than-real spherical world. Lands and mountains and oceans of the spherical world will sometimes drop out of reality after being real for a few centuries, and other regions will become real in their places." At present, the Circle of Reality includes parts of Europe, a small portion of Africa, Ireland, and part of the North Atlantic Ocean.</p>
+            <h3 id="cosmology-brandon">Saint Brandon’s Cosmography</h3>
+            <p>At Gaire Castle Hieronymous Talking-Crow tells Saint Brandon that the American Flat Earth Society has taken him for its patron. Surely a man who has sailed so far knows better? Brandon, himself a giant, gives him the dimensions of the earth. It’s a lens eighteen hundred miles across, a hundred miles thick at the center and at most a hundred feet thick at the rim, water included (66).</p>
+            <blockquote class="epigraph">
+                <p>“I once sailed to the very edge of the lens-shaped earth and was able to look down over the edge of it and into the foggy void.”</p>
+                <div class="epigraph-source">Saint Brandon to Hieronymous Talking-Crow (66)</div>
+            </blockquote>
+            <p>In the year 553 Brandon crawled out on a plank forty feet past the edge. Down in the mist he could just make out the sphere on which the lens floats. As the lens drifts, whole countries pass in and out of reality. For now its Circle of Reality takes in parts of Europe, a little of Africa, “Holy Ireland of course,” and part of the North Atlantic. Hilary asks whether the people in the room are real. Some are, says Brandon. He spares their feelings by leaving it there. A man can live on the lens and still be unreal (66–68).</p>
 
-            <h3>The Ogre-Sioga's Inside/Outside</h3>
-            <p>The Ogre-Siog at Gaire Castle offers another cosmological model:</p>
-            <div class="epigraph">
-                <p>"There are two sides to the world, the inside and the outside. The inside is real and the outside is less than real. Mostly we Sioga live on the inside or real side of the world. We only come onto the outside of the world to steal apples or, in my case, to visit with the Countess Maude Grogley whom I love."</p>
-            </div>
-            <p>When the Sioga "come up on the outside of the world," they usually emerge in "the lens-shaped world, but sometimes we come up onto what [Saint Brandon] calls the spherical world in places out of correspondence with the lens-world." This suggests multiple overlapping geographies—lens/sphere, inside/outside—none of which is simply "real."</p>
+            <h3 id="cosmology-ogre">The Ogre-Siog on the Inside and the Outside</h3>
+            <p>The Morning Ogre-Sioga keeps Perpetua Parisi company at Gaire Castle. When his turn comes to speak, the narrator calls him the Ogre-Siog. In twenty-two lifetimes he’s had occasion to visit both of Brandon’s worlds. He counts them both as the outside, the less real side of the world (66, 69).</p>
+            <blockquote class="epigraph">
+                <p>“Mostly we Sioga live on the inside or real side of the world. We only come onto the outside of the world to steal apples or, in my case, to visit with the Countess Maude Grogley whom I love.”</p><div class="epigraph-source">The Ogre-Siog (69)</div>
+            </blockquote>
+            <p>The Sioga usually come up on the lens. Sometimes they surface on the sphere beyond the rim of the lens. The Ogre-Siog can tell the difference. The apples are better on the lens, and the Countess lives there. The Morning Angel agrees the difference is slight and gives the whole question of reality the same weight Brandon does, one eleventh (68–70).</p>
 
-            <h3>Alexander the Great on Reality</h3>
-            <p>In the catacombs of the Parisi library at Sora (Ch. 4), Hieronymous Talking-Crow interviews Alexander the Great—one of the "imperfectly dead" who can still converse with the living. Alexander provides crucial testimony about the distribution of reality:</p>
-            <div class="epigraph">
-                <p>"Unreality is more the rule than the exception. Beyond the 'ecume', the old civilized core of the world, it was mostly unreality. In Europe everything across the Danube North of Thrace was unreal. In Africa, everything beyond three days march south of Thebes in Egypt was unreal. (All deserts are unreal.) In nearer Asia, everything south of the Cedraei region of Arabia was unreal... Everything beyond sight of land in the Arabian Ocean was unreal. An Ocean that has no further shore becomes unreal beyond sight of its primary shore."</p>
-                <div class="epigraph-source">—Alexander the Great</div>
-            </div>
-            <p>Alexander's crucial insight: "Reality is not something that one has the right and title to. It is something that must be earned." He warns that "if you conquer one such [unreal] land, what have you conquered? And if you die there of the unreality disease, you are really dead." Even the Americas, though Greeks and Phoenicians traded there in his day, were known to be unreal.</p>
-            <p>On Atrox, Alexander is dismissive: "He is a compulsive traveler, as are all giants... He has staying power, but that's all. His mind is altogether second class. But we can't all be Alexanders, can we?"</p>
+            <h3 id="cosmology-alexander">Alexander the Great on Reality</h3>
+            <p>At the Parisi villa near Sora, Leo recommends Alexander the Great as one of the most accommodating of the “imperfectly dead” on the library shelves. Hieronymous Talking-Crow rolls out the stone coffin and lifts the counterweighted lid. Alexander once employed a talking crow to spy on his enemies. He had to have it executed for spying on him (52–54).</p>
+            <blockquote class="epigraph">
+                <p>“If you conquer one such land, what have you conquered? And if you die there of the unreality disease, you are really dead.”</p>
+                <div class="epigraph-source">Alexander the Great on the conquest of unreal lands (53)</div>
+            </blockquote>
+            <p>Alexander could tell by the wind in his face whether a country was real. Beyond the old civilized core, the “ecume,” most of the world was unreal. Reality gave out across the Danube north of Thrace, three days’ march south of Thebes, south of the Cedraei in Arabia and out of sight of land in the Arabian Ocean. According to Alexander, Greeks and Phoenicians traded in the Americas in his own day and knew them to be unreal. Could America have become real since? Alexander won’t venture an opinion. Of reality he says, “It is something that must be earned” (53).</p>
+            <p>Alexander kept a company of a hundred and twenty giants in the forefront of battle. He got to know Atrox only after his own death, by listening to him talk to himself in the libraries. Atrox generally spends Mondays here and has a different address for each of the nine days. Alexander grants him staying power and deplores his characters. “His mind is altogether second class. But we can’t all be Alexanders, can we?” (53–54).</p>
 
-            <h3>The Fortean Universe</h3>
-            <p>Charles Fort (appearing at a séance in Ch. 9) describes his alternative cosmos:</p>
-            <div class="epigraph">
-                <p>"I discovered that the sky could be as high as twenty-seven miles and as low as seven feet, that the moon was about the size of an Iowa hay-barn, which is to say large, but not exceedingly large... In my universe, people are sometimes able to make personal visits to the interiors of atoms. It's like a circus or carnival inside an atom, ferris wheels and giddy-go-rounds and slambangos and sky-rides all over the place."</p>
-                <div class="epigraph-source">—Charles Fort</div>
-            </div>
-            <p>Fort explains the loss of strength by the visit of the hundred-and-nine-year locusts. These invisible “dekapods” consume the “daily-life-elixir.” According to Fort the plagues will be a mortal danger to the world if they last into the second week (133–34).</p>
-            <p>Fort's key observation for Solomon: "If a fellow was about the size of a baseball, he'd be perfect for the trip" into atoms. This foreshadows Solomon's ultimate advantage—his grotesque smallness becomes his cosmic qualification.</p>
+            <h3 id="cosmology-fort">The Fortean Universe</h3>
+            <p>At the séance in Lecco, Charles Fort strikes a match on the sky to light his cigar. Gorgonius wants to know what materials he used to create his universe. Fort claims the credit for discovering it. The sky ranges in height from seven feet to twenty-seven miles. The moon is about the size of an Iowa hay-barn (130–31).</p>
+            <blockquote class="epigraph">
+                <p>“In the Fortean Universe, people are almost small enough and the atoms are almost big enough.”</p>
+                <div class="epigraph-source">Charles Fort to Solomon Izzersted (132)</div>
+            </blockquote>
+            <p>Leo asks Fort why the heavens are going dim and the earth’s grip on its own pelt is weakening. Fort blames the hundred-and-nine-year locusts, invisible ten-legged creatures that feed on the “daily-life-elixir.” He cites the Book of Jasher for the assurance that the plagues can kill the world only if they last into a second week (133–34).</p>
+            <p>Solomon has a practical interest in the size of atoms. Fort spent thirty-one days at the carnival inside one, among the ferris wheels, giddy-go-rounds and slambangos. When he came out with his thousand-page journal, less than a thousandth of a second had passed. How small should a traveler be? A man the size and shape of a baseball would suit perfectly. A few pages later Faunus catches Solomon in a peculiar blink. Solomon has spent thirty-one nights talking to the circus people (132–33, 136).</p>
         </section>
 
         <!-- THEMES -->
         <section id="themes">
             <h2>Themes</h2>
+<details class="topic-list" data-no-dict><summary>Browse 8 topics</summary><div><a href="#themes-authorship">Creation &amp; Authorship</a><a href="#themes-laughter">Laughter &amp; Joy</a><a href="#themes-birth">Birth, Rebirth &amp; Transformation</a><a href="#themes-autonomy">Parasitism &amp; Autonomy</a><a href="#themes-solid">The Solid Ones &amp; the Rarified Ones</a><a href="#themes-succession">Succession &amp; Hierarchy</a><a href="#themes-evil">The Mystery of Evil</a><a href="#themes-continuity">Impermanence &amp; Continuity</a></div></details>
 
 
-            <h3>Creation & Authorship</h3>
-            <div class="epigraph">
-                <p>"It almost seems that we are no more than characters in a big sprawling novel that Atrox and perhaps some of his friends are writing. It's an idea that I try to chase away by throwing rocks at it, and it squawks and flies right back to me."</p>
-                <div class="epigraph-source">—Gorgonius Pantera</div>
-            </div>
+            <h3 id="themes-authorship">Creation & Authorship</h3>
+            <blockquote class="epigraph">
+                <p>“It almost seems that we are no more than characters in a big sprawling novel that Atrox and perhaps some of his friends are writing,” Gorgonius hazarded. “It’s an idea that I try to chase away by throwing rocks at it, and it squawks and flies right back to me.”</p>
+                <div class="epigraph-source">Gorgonius Pantera at Sora (51)</div>
+            </blockquote>
 
-            <p>The Scribbling Giants literally "write the scenarios and histories for the world." But who writes the Giants? The <em>Wall Street Journal</em> (Eighth Day Edition) captures the paradox:</p>
+            <p>Mary Brandy keeps the sprawling novel and changes its author. God is writing it. Atrox and his friends may get leave to write “a phrase or two in it now and then” (51). Consider what Sandra Ott can do with three lines. She takes the feather in both hands, writes in her journal and fills Evenrood Manor with policemen (106). How much of the world can a subordinate author write in a phrase?</p>
 
-            <div class="epigraph">
-                <p>"The clear fact is that the World of Computers is entirely a world of Metaphor and Mythology. That is the whole purpose of it. We already had the World of Fact. Oh, the poor, dingy, hopeless, small-minded World of Fact! It didn't deserve much, but it deserved at least to have its nakedness clothed with metaphor and mythology."</p>
-            </div>
+            <blockquote class="epigraph">
+                <p>“The clear fact is that the World of Computers is entirely a world of Metaphor and Mythology. That is the whole purpose of it. We already had the World of Fact.”</p><div class="epigraph-source"><em>Wall Street Journal</em>, Special Eighth Day Overseas Edition (167)</div>
+            </blockquote>
 
-            <p>Multiple characters participate in world-writing: Jane Chantal paints birds and trees into existence; Denis forges artifacts that perform miracles; Hilary's computer generates fish without fish. The hierarchy of authorship—God, Giants, human artists, computers—remains deliberately unstable. Mary Brandy suggests: "It is more likely that we are all no more than characters in a big sprawling novel that God is writing, and perhaps Atrox and some of his friends are permitted to write a phrase or two in it now and then."</p>
+            <p>The <em>Journal</em> says the Twelve have given up the search for reality without knowing it. They are looking for an acceptable metaphor for the world (167). The first computer experiment in the book has supplied Oklahoma with fish for more than three thousand stores (4–6). What would the fish inspector make of the <em>Journal</em>’s distinction?</p>
 
-            <h3>Laughter & Joy</h3>
-            <p>The novel's title refers to Gaire Castle—"East of Laughter Castle"—and the motif recurs obsessively:</p>
+            <h3 id="themes-laughter">Laughter & Joy</h3>
+            <p>The title first gives an address. Countess Maude was born in Lastoir de Gaire, an inner suburb of Dublin (15). When the travelers reach her castle she tells them its old name, East of Laughter, and tells them where they are in relation to the object of their quest. They are “marooned East of Reality” (63).</p>
 
             <ul style="margin-left: 1.5rem; margin-bottom: 1rem;">
-                <li><strong>Gaire</strong> = Laughter in Irish/Shelta; the Little People's Eden before human Eden</li>
-                <li><strong><em>The Laughing Christ</em></strong> of Creophylus, Denis's masterwork forgery</li>
-                <li><strong>Laughter-Lynn Casement</strong>, born with "the infectious laugh she evinced before she was twelve hours old"</li>
-                <li><strong>The Riant (Laughing) Giant</strong>—Solomon's self-promotion</li>
-                <li><strong>Solomon's spherical grin</strong> that "spread until it included all of him"</li>
-                <li><strong>Denis's motto</strong>: "Awaken to Laughter" (Lombardy family motto)</li>
+                <li><strong>Gaire.</strong> In a document her daughter reads aloud, Maude gives the meaning of Gaire in Shelta as Laughter. An Italian Lamia has told her that the Little People lost their Eden eleven years before the human pair lost theirs. At the end of the Dublin tram line the only place left with the name is a pub (16–17).</li>
+                <li><strong><em>The Laughing Christ.</em></strong> Denis carved the statue himself. When he brings it up into the daylight, he draws breath as sharply as the other ten. Laughter-Lynn is the first to say that someone in the marble is alive (135–36).</li>
+                <li><strong>Laughter-Lynn.</strong> She was laughing before she was twelve hours old. She owes her name to the laugh. Laughter was also an old name on her mother’s side (15).</li>
+                <li><strong>The Riant Giant.</strong> Some of the New York crowd laugh in derision. About seven hundred of the ten thousand trumpets give the jackass laugh. Jane can do it without an instrument (171–72).</li>
+                <li><strong>Solomon’s grin.</strong> On the bandstand Mary Brandy knows him by it even at a height of a hundred feet. In the last sentence the grin takes in all there is of him (171–72, 176).</li>
+                <li><strong>Awaken to Laughter.</strong> Laughter-Lynn thinks Denis ought to be called Lombardy. The poplar on his coat of arms and the motto both belong to that name (32).</li>
             </ul>
 
-            <div class="epigraph">
-                <p>"He who is throned in Heaven laughs."</p>
-                <div class="epigraph-source">—Psalms (Chapter 10 epigraph)</div>
-            </div>
+            <blockquote class="epigraph">
+                <p>“He who is throned in Heaven laughs”</p>
+                <div class="epigraph-source">Psalms, first epigraph to chapter 10 (141)</div>
+            </blockquote>
 
-            <p>The Irish song at the head of Sunday’s chapter tells Laughing Kelly to stop laughing now that he is dead. Countess Maude may be whistling it at the foot of the rockslide (141). An answer comes on the Eighth Day, when her daughter laughs from under the rocks at the sight of her mother renewing her youth (163–64).</p>
+            <p>The Irish song at the head of Sunday’s chapter tells Laughing Kelly to stop laughing now that he is dead. Countess Maude may be whistling it at the foot of the rockslide (141). On the Eighth Day Laughter-Lynn laughs from under the rocks at her mother’s antics (163–64).</p>
 
-            <h3>Birth, Rebirth & Transformation</h3>
-            <p>The novel is obsessed with double births and untimely transformations:</p>
+            <h3 id="themes-birth">Birth, Rebirth & Transformation</h3>
+            <p>Laughter-Lynn asks how a person can qualify as a giant later in life. Faunus names three people who have been born a second time. He thinks he knows what will keep two of them from the office (137–38).</p>
 
             <ul style="margin-left: 1.5rem; margin-bottom: 1rem;">
                 <li><strong>Laughter-Lynn</strong> spends the same fifty-five years in the underground Shoga school and in a goose egg. Her mother reckons a day and a night (20–21).</li>
-                <li><strong>Jane Chantal</strong>: murdered, then rewritten by Atrox as nine-year-old Jane Galatea</li>
-                <li><strong>Solomon Izzersted</strong>: born as a "grotesque brilliant growth on the belly" of John Barkley, then "torn from the navel... by the ravening teeth of Prince Leonardo"—"born From the Panther's Teeth"</li>
+                <li><strong>Jane Chantal</strong> dies at Sora. The transparent Janes whom Atrox writes at Gaire Castle keep collapsing. At Oosterend a girl of nine runs up the beach to play a guessing game with Hilary (57–58, 70–76).</li>
+                <li><strong>Solomon Izzersted</strong> counts his deliverance from the panther’s teeth as his second birth. If there is no prophecy about it yet, he says, there will be (114–16, 173–74).</li>
                 <li><strong>Faunus</strong> says that the saint can enjoy the beatific vision while the faun goes about his business on earth. The priest at Lecco calls the canonization a folk joke (135–38, 142).</li>
-                <li><strong>Countess Maude Grogley</strong>: transforms into a snake to enter the Fountain of Youth (she is of "the were-snake families," one of "The One Hundred Holy Snakes of Ireland" that Saint Patrick did not banish)</li>
+                <li><strong>Countess Maude</strong> credits her descent from an Irish were-snake family with her ability to enter the narrow fountain. She comes out young again. Her daughter, buried close by, supplies the laugh (163–64).</li>
             </ul>
 
-            <p>Saint Faunus offers untimely birth as one way to qualify for giantship (137–38). In his ballroom Solomon supplies an account of his own second birth (173–74).</p>
+            <p>Faunus thinks Solomon too small to be a giant. In New York Solomon offers the same fact as a qualification. Who else could take tourists into an atom? Faunus is right about Laughter-Lynn. She dies before the offer he thinks she might have had in the morning (137–40, 173–74).</p>
 
-            <h3>Parasitism & Autonomy</h3>
+            <h3 id="themes-autonomy">Parasitism & Autonomy</h3>
             <p>The opening roster ranks Solomon first and John second among the world’s mathematicians (vii). Once they combine their talents, Lafferty gives them a singular noun, “the greatest advocacy mathematician in the world” (10). John’s death will free Solomon to go about on his own. Solomon tells John exactly what it will cost him in mathematics. He will be half of what the two of them were (114).</p>
 
             <p>Leonardo frees Solomon from John Barkley’s body at the cost of John Barkley’s life (114–15). Solomon later counts this as his second birth. Among his qualifications for the highest office he lists his ability to enter the Fountain of Youth. The reader has already seen Countess Maude do it (139, 163–64, 173–74).</p>
 
             <p>Jane keeps Joyeuse Vice-Reine in a hunting horn. Only an artist can see the computer. Jane has arranged to do all the agreeable work herself, yet when she comes home from a trip she sometimes finds the work already done (7–8). Who has the better claim to be the artist then?</p>
 
-            <h3>The Solid Ones & the Rarified Ones</h3>
+            <h3 id="themes-solid">The Solid Ones & the Rarified Ones</h3>
             <p>Eighty percent of the audience at the conference are wide awake. When they lose interest and leave, the people still talking have to account for the departure of the majority (40–41).</p>
 
-            <div class="epigraph">
+            <blockquote class="epigraph">
                 <p>“They are the canaille, they are the lumpenproletariat,” said Jane Chantal Ardri.</p><p>“But try to get along without them,” said Mary Brandy Manx the Mayor of Port Saint Mary. “They are the solid ones. We rarified ones are those filled with air.”</p>
                 <div class="epigraph-source">Chapter 4, p. 41</div>
-            </div>
+            </blockquote>
 
             <p>Mary Brandy includes herself among the people filled with air. Four pages earlier we learn that she wears the same dress to go swimming as she does to go up in her balloon. When she swims in it, she looks like a balloon herself (37).</p>
 
-            <p>Alexander the Great's adage becomes central: "Reality is not something that one has the right and title to. It is something that must be earned."</p>
+            <p>The tests settle the matter to the satisfaction of the people who go home. The people who stay have a harder question. If someone woke up, would there be anything to wake up to? In the library that night Alexander tells Hieronymous that reality has to be earned. Asked whether an unreal country can become real, he has to admit he does not know (32, 40–41, 52–53).</p>
 
-            <h3>Succession & Hierarchy</h3>
+            <h3 id="themes-succession">Succession & Hierarchy</h3>
             <p>In New York Solomon announces the other six appointments correctly. His error concerns his own place in the order of succession (173–74).</p>
 
             <p>Atrox held the highest office. His successor will take the lowest. The highest now goes to Denis Lollardy, who accepted the Timbuktu Giant’s duties with some reluctance (162, 174–75).</p>
 
             <p>The last shall be first, with an awkward proviso for Solomon. He has already worked out the Top Giant’s share of the profits, two-thirds. Now a seventh would suit him. His colleagues leave him the lot. Whether the enterprise will bring in the billion dollars a year he expects remains to be seen (174–76).</p>
 
-            <h3>The Mystery of Evil</h3>
-            <p>Prince Leonardo the Great remains genuinely mysterious. He arrives "from the Exterior Darkness," establishes the "Green Pasture Counselling Service" to ease "tired and troubled souls," yet kills John Barkley Towntower. Leo Parisi holds him responsible for the murders of Atrox and Roderick Outreach. He is less certain about Jane Chantal (114–16). Beneath the gallows a black panther lays her head in a woman’s lap. The two are twins, both married to Leonardo. The woman says, “But the Mystery of Evil was on him and we could do nothing” (119).</p>
+            <h3 id="themes-evil">The Mystery of Evil</h3>
+            <p>At his Green Pasture Counselling Service, Prince Leonardo speaks out of the darkness to the sound of falling water. His voice eases many troubled souls. He cannot ease his own (29–30). On Friday he kills John Barkley Towntower. When the dead panther turns into the smiling man, Leo Parisi identifies the murderer of Atrox and Roderick. About Jane he is less certain (114–16).</p>
 
-            <p>Lafferty offers no explanation. Some beings are simply agents of chaos—necessary to the world's operation, perhaps, but ultimately incomprehensible. The Strange Man is "young, handsome, fair, smiling... and covered with blood." Evil wears a pleasant face.</p>
+            <p>Leonardo has already told the reader how to look at his coat. He is a black panther marked with gold everywhere except for one bar on his forehead (30). At the gallows Hieronymous takes the black bar for the mark of Cain. Denis takes it for the one unmarked spot. In his reading the beauty of the gold helps to explain how the mark could protect a murderer from being killed (116). At the foot of the gallows one of Leonardo’s wives speaks for both sisters. “But the Mystery of Evil was on him and we could do nothing” (119).</p>
 
-            <h3>Impermanence & Continuity</h3>
-            <div class="epigraph">
+            <h3 id="themes-continuity">Impermanence & Continuity</h3>
+            <blockquote class="epigraph">
                 <p>“Why worry about life,” they tell the living. “It’s only temporary.”</p>
                 <div class="epigraph-source">The dead on the Eighth Day (168)</div>
-            </div>
+            </blockquote>
 
-            <p>The novel's tone is elegiac despite its comic surface. Laughter-Lynn is buried under the rock slide; the player pianos at Sora play "forever" underground; the Giants die one by one hoping for replacements. Yet continuity persists: the Countess Maude wants Denis to deed her the rock slide so she can "eat my breakfast there some mornings"; Solomon's grin "spread until it included all of him"; the seven Giants are replaced and the world goes on.</p>
+            <p>Each of the two landslides has its sequel in a sound from underground. At Sora the buried clock strikes midnight. People will go on hearing the thirteen player pianos long after the family has gone (58). At Lecco the sound that travels through the rocks is Laughter-Lynn’s laugh (164). Maude has already asked Denis to give her eleven acres of the Irish Gardens, rockslide and all, so that she can come back and eat her breakfast there (142).</p>
 
-            <p>When Caesar calls the <em>Broken Arrow Daily Ledger</em> editorial a planted story, Denis replies, “An unplanted story will not grow” (167). The editorial recommends a native son of Broken Arrow, Solomon Izzersted. The owner and editor of the paper is a cousin of Solomon’s, or at least of John Barkley’s.</p>
+            <p>The dead take a lively interest in the choice of a new Giant (168–69). The <em>Broken Arrow Daily Ledger</em> assures its readers that Solomon will produce one. Caesar points out that a cousin of Solomon’s, or at any rate of John’s, owns and edits the paper. Denis has a good word for the planted story. “An unplanted story will not grow” (167).</p>
         </section>
 
         <!-- THE MURDERS -->
@@ -4041,7 +4066,7 @@ dialog.dict-popup::backdrop { background: rgba(32,21,13,.12); }
                     <tr>
                         <td><strong>John Barkley Towntower</strong></td>
                         <td>Stomach bitten out (panther attack)</td>
-                        <td>Late Friday afternoon at Port Saint Mary, ch. 8 (114–15)</td>
+                        <td>Late Friday afternoon on the strip of shore claimed by Castletown, ch. 8 (114–16)</td>
                         <td>Solomon survives (115).</td>
                     </tr>
                 </tbody>
@@ -4061,7 +4086,7 @@ dialog.dict-popup::backdrop { background: rgba(32,21,13,.12); }
                     <tr>
                         <td><strong>Prince Leonardo the Great</strong></td>
                         <td>Hanged on gibbet-gallows</td>
-                        <td>Friday at Port Saint Mary, ch. 8 (114–17)</td>
+                        <td>Friday at the gallows shared by the three towns, ch. 8 (107–108, 115–17)</td>
                         <td>The dead panther changes into a man and back again (116–17).</td>
                     </tr>
                 </tbody>
@@ -4147,7 +4172,7 @@ dialog.dict-popup::backdrop { background: rgba(32,21,13,.12); }
 
             <div class="glossary-entry">
                 <span class="glossary-term">Port Saint Mary</span>
-                <div class="glossary-def">Town on the Isle of Man where Mary Brandy Manx is Mayor. Served by an ancient gallows-gibbet shared with Port Erin and Castletown. Site of the Friday chapter, Prince Leonardo's hanging, and the Night of Strangulation. The Spanish Head College of Royal Penny-Whistlers is founded here.</div>
+                <div class="glossary-def">Mary Brandy Manx’s town on the Isle of Man. Port Saint Mary, Port Erin and Castletown share a gallows (107–108). Mary Brandy can see it from her house. The pennant flying over it belongs to Castletown (114–16). To spare the three towns a quarrel, Gregory proposes naming the penny-whistlers’ college for Spanish Head (117).</div>
             </div>
 
             <div class="glossary-entry">
@@ -8638,7 +8663,7 @@ dialog.dict-popup::backdrop { background: rgba(32,21,13,.12); }
 
                 <div class="dict-entry" id="dict-entry-towntower--john-barkley" data-aliases="John Barkely Towntower">
                     <span class="dict-term"><a class="dict-permalink" href="#dict-entry-towntower--john-barkley">Towntower, John Barkley</a></span>
-                    <div class="dict-def">Solomon and Donohoe recall John’s ventriloquism act at the Caladium Music Hall in Dublin (59–61). Leonardo kills John at Port Saint Mary (114–15). See <a class="dict-see" href="#dict-entry-john-barkley-towntower"><em>John Barkley Towntower</em></a>.</div>
+                    <div class="dict-def">Solomon and Donohoe recall John’s ventriloquism act at the Caladium Music Hall in Dublin (59–61). The news of John’s murder reaches Mary Brandy at Port Saint Mary. Mayor McEnglish says the murder took place within the precincts of Castletown (114–16). See <a class="dict-see" href="#dict-entry-john-barkley-towntower"><em>John Barkley Towntower</em></a>.</div>
                 </div>
 
                 <div class="dict-entry" id="dict-entry-traceries">
@@ -8942,7 +8967,7 @@ dialog.dict-popup::backdrop { background: rgba(32,21,13,.12); }
                 <li><strong>Atrox Fabulinus</strong> dies at Oosterend by his own quill. The screams end chapter 6. The discovery of his body opens chapter 7 (88–92).</li>
                 <li><strong>Roderick Outreach</strong> dies at Evenrood Manor on Thursday. Hilary sees the stranger again. On Friday Leo identifies the murderer of both men (105–6, 116).</li>
                 <li><strong>John Barkley Towntower</strong> is killed by Leonardo late Friday afternoon (114–15).</li>
-                <li><strong>Prince Leonardo the Great</strong> — hanged Friday (Ch. 8) by townspeople of Port Saint Mary</li>
+                <li><strong>Prince Leonardo the Great</strong> hangs on Friday from the gallows shared by the three towns (107–108, 115–17).</li>
                 <li><strong>Hieronymous Talking-Crow</strong> — Night of Strangulation, Friday (Ch. 8)</li>
                 <li><strong>Hilary Ardri</strong> dies in a strangulation nightmare on Saturday at Lecco (121, 123).</li>
                 <li><strong>Laughter-Lynn Casement</strong> — rock slide Saturday (Ch. 9)</li>
@@ -9008,7 +9033,7 @@ dialog.dict-popup::backdrop { background: rgba(32,21,13,.12); }
             <div style="margin: 1rem 0; padding: 1rem 1rem 1rem 1.5rem; background: rgba(139, 69, 19, 0.05); border-left: 3px solid #8b4513;">
                 <h4 style="margin-top: 0;">Isle of Man</h4>
                 <ul style="margin-left: 1.5rem;">
-                    <li><strong>Port Saint Mary</strong>: Town on the southern part of the island, on Spanish Head. Mary Brandy Manx is Meara (Mayor). "Twenty-nine miles from Ireland, thirty-one miles from England, and twenty-one miles from Scotland"—but Scottish miles are "very long miles because of the treacherous currents and the howling winds." Site of Friday's chapter. Shares an ancient gallows-gibbet with Port Erin and Castletown. The three towns share Old Cow Stew at festivals. Home of the Spanish Head College of Royal Penny-Whistlers (founded Ch. 11). Site of Prince Leonardo's hanging and the Night of Strangulation.</li>
+                    <li><strong>Port Saint Mary.</strong> Mary Brandy Manx is Meara of this town on Spanish Head (37). On Friday the three mayors read from the <em>Dublin Docket</em> over Old Cow Stew (110–13). The gallows serves all three towns, though Mayor McEnglish insists that the fatal strip of shore belongs to Castletown (107–108, 116). Mary Brandy signs the articles for the Spanish Head College of Royal Penny-Whistlers in chapter 8 (117).</li>
                 </ul>
             </div>
 
@@ -9202,7 +9227,7 @@ dialog.dict-popup::backdrop { background: rgba(32,21,13,.12); }
             <div class="glossary-entry">
                 <span class="glossary-term">Why are fifteen persons known as the Group of Twelve?</span>
                 <div class="glossary-def">
-                    <p>Gorgonius counts the company on his fingers in the Sky Studio. John Barkley Towntower and his talking navel count as two (91). Three of the fifteen die at Port Saint Mary. “And still there were twelve of them in the Group of Twelve” (121). Hilary dies at Lecco, leaving eleven (123).</p>
+                    <p>Gorgonius counts the company on his fingers in the Sky Studio. John Barkley Towntower and his talking navel count as two (91). Three of the fifteen die on the Isle of Man (114–16, 120–21). “And still there were twelve of them in the Group of Twelve” (121). Hilary dies at Lecco, leaving eleven (123).</p>
                     <p>How can three more deaths leave nine? Watch Denis raise the Laughing Christ twice. The first time there are eleven spectators, including the sculptor. Saint Faunus is still inside the statue (135). Of the three who die on the mountain, only Leo and Laughter-Lynn were among the eleven (140). The second time there are ten spectators. Countess Maude has joined the nine. The priest has gone (141–43). Of the nine who reach Klavierschloss, only Perpetua and Monika never become Scribbling Giants (173–75). See <a href="https://www.arriveateasterwine.com/post/01-east-of-laughter" target="_blank" rel="noopener">Essay 01</a>, note 3, and <a href="https://www.arriveateasterwine.com/post/02-east-of-lafferty-forgery" target="_blank" rel="noopener">Essay 02</a>, note 27.</p>
                 </div>
             </div>
